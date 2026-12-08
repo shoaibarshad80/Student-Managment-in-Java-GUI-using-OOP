@@ -1,4 +1,6 @@
 # -Shoaib-Student-Managment-in-Java-GUI-using-OOP
+
+![Language](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white) ![Platform](https://img.shields.io/badge/platform-Desktop-24292F?logo=project&logoColor=white) ![Stars](https://img.shields.io/github/stars/shoaibarshad80/Student-Managment-in-Java-GUI-using-OOP?style=social) ![Last%20Commit](https://img.shields.io/github/last-commit/shoaibarshad80/Student-Managment-in-Java-GUI-using-OOP/main?label=last%20commit)
 # 🎓 Java School Management System
 
 This is a **Java-based GUI project** built using **Object-Oriented Programming (OOP)** concepts.  
@@ -47,5 +49,3 @@ Riphah International University
 ---
 
 ⭐ *If you like this project, give it a star on GitHub!*
-
-
